@@ -2,6 +2,7 @@ return {
 	"folke/sidekick.nvim",
 	opts = {
 		-- add any options here
+		nes = { enabled = false }, -- Next Edit Suggestions require Copilot LSP
 		cli = {
 			mux = {
 				backend = "zellij",
